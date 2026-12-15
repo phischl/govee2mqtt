@@ -4,7 +4,7 @@
 # Pinned rather than :latest so a build is reproducible and Dependabot can
 # see when it moves. This stage only exists to mint /etc/passwd and an
 # empty /data for the final image.
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS builder
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS builder
 ARG TARGETPLATFORM
 
 RUN adduser \
